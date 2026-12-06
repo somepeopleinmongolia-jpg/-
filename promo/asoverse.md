@@ -12,7 +12,7 @@ https://sotsuron-girigiri.web.app/
 (公開される名前なので、ご自身で入力してください)
 
 ## 作品画像
-`og.png`(1200×630、シェア用の横長)がおすすめ。縦のスクリーンショットなら `promo/1-title.png`、`2-gacha.png`、`3-lab.png`。
+`promo/thumb.png`(1200×900、4:3)がおすすめ。掲載サイトで切り抜かれても収まるよう、中央に寄せて作ってあります。縦のスクリーンショットなら `promo/1-title.png`、`2-gacha.png`、`3-lab.png`。
 
 ## 作品の種類
 今の状態(公開中のまま)でOK
